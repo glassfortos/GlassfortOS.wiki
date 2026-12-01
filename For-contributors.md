@@ -12,6 +12,13 @@ the repository:
 | Packages | [`components/`](https://github.com/glassfortos/GlassfortOS/tree/main/components) – one folder per package, each with a README |
 | Tests | [`tests/vm/`](https://github.com/glassfortos/GlassfortOS/tree/main/tests/vm) – automated installs and rollbacks in QEMU |
 
+## Testing the developer preview
+
+The most useful help right now: install [v0.1](https://github.com/glassfortos/GlassfortOS/releases/tag/v0.1) in a virtual machine
+(UEFI firmware, for example GNOME Boxes or virt-manager with OVMF) or on a
+spare PC, and [report what breaks](https://github.com/glassfortos/GlassfortOS/issues/new/choose).
+Mention the release and whether it ran in a VM or on real hardware.
+
 ## Rules for this wiki
 
 - Only what is built, tested and unlikely to change. Plans stay in `docs/`.

@@ -13,6 +13,7 @@
 - [Glossary](Glossary)
 
 **Project**
+- [Download v0.1](https://github.com/glassfortos/GlassfortOS/releases/tag/v0.1)
 - [For contributors](For-contributors)
 - [Website](https://glassfortos.github.io/GlassfortOS/)
 - [Roadmap](https://github.com/orgs/glassfortos/projects/1)
