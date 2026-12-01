@@ -1,7 +1,8 @@
 # Installing Glassfort
 
-> There is no public download yet. This page describes the installer in the
-> preview builds.
+> This page describes the installer in the developer preview
+> [v0.1](https://github.com/glassfortos/GlassfortOS/releases/tag/v0.1). It is for developers and testers, not for a computer whose
+> data you need.
 
 ## What you need
 
@@ -14,6 +15,22 @@
 > **The installer erases the whole disk you choose.** Installing next to an
 > existing Windows (dual boot) is planned, not available yet. Back up your
 > files first.
+
+## Getting the ISO
+
+Download both ISO parts and `SHA256SUMS` from the
+[v0.1 release](https://github.com/glassfortos/GlassfortOS/releases/tag/v0.1)
+into one folder (GitHub allows at most 2 GiB per file). On Linux, join and
+check them:
+
+```sh
+cat glassfort-2026.12-x86_64.iso.part* > glassfort-2026.12-x86_64.iso
+sha256sum -c --ignore-missing SHA256SUMS
+```
+
+Then write the ISO to the USB stick, for example with GNOME Disks
+(*Restore Disk Image*), Ventoy or `dd`. Secure Boot is not supported yet:
+turn it off in the firmware settings.
 
 ## Starting the installer
 

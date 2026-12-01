@@ -8,9 +8,9 @@ Glassfort is a Linux system that works the way Windows taught you, looks like
 frosted glass, and saves a restore point before every software change. This
 guide explains how to install it and how to use what makes it different.
 
-> **Status:** Glassfort is in development. There is no public download yet;
-> this guide describes the preview builds and only covers what is built and
-> tested. See the [roadmap](https://github.com/orgs/glassfortos/projects/1)
+> **Status:** Glassfort is in development. The first developer preview,
+> [v0.1](https://github.com/glassfortos/GlassfortOS/releases/tag/v0.1), is for developers and testers, not for daily use. This guide
+> describes v0.1 and only covers what is built and tested. See the [roadmap](https://github.com/orgs/glassfortos/projects/1)
 > for what comes next.
 
 ## Start here

@@ -1,1 +1,1 @@
-Glassfort is open source (GPL-3.0-or-later); this guide is CC BY-SA 4.0. Based on Arch Linux, not affiliated with it. The guide describes the preview builds; the specification lives in [`docs/`](https://github.com/glassfortos/GlassfortOS/tree/main/docs).
+Glassfort is open source (GPL-3.0-or-later); this guide is CC BY-SA 4.0. Based on Arch Linux, not affiliated with it. The guide describes the developer preview v0.1; the specification lives in [`docs/`](https://github.com/glassfortos/GlassfortOS/tree/main/docs).

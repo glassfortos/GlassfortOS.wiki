@@ -18,6 +18,22 @@ you come from Windows.
 
 Windows float like on Windows. Drag a window to a screen edge to snap it.
 
+## Keyboard shortcuts
+
+Press `Super`+`K` (or click the keyboard icon in the top bar) for a list of
+the most useful shortcuts. A few of them:
+
+| Keys | What it does |
+|---|---|
+| `Super` | Open the start menu and search |
+| `Super`+`L` | Lock the screen |
+| `Super`+`←` / `→` | Snap the window to the left or right half |
+| `Super`+`D` | Show the desktop |
+| `Super`+`E` | Open the file manager |
+| `Super`+`V` | Clipboard history |
+| `Super`+`.` | Emoji picker |
+| `Ctrl`+`Shift`+`Esc` | System monitor (like the Task Manager) |
+
 ## Light, dark, automatic
 
 Glassfort has a light and a dark look. *Automatic* (the default) switches by
