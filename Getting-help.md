@@ -15,7 +15,7 @@ Glassfort; ask here.
 ## A good bug report
 
 - What you did, what happened, what you expected.
-- Your version: the release you installed (for example v0.1) and the output
+- Your version: the release you installed (for example v0.2) and the output
   of `pacman -Q glassfort-desktop` in a terminal.
 - Errors from the current start: `journalctl -b -p err` (remove anything
   private before posting).

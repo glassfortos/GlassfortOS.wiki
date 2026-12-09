@@ -40,6 +40,9 @@ The state you came from is not lost: it appears in the list as **Backup
 before a restore**, so you can go back to it.
 
 To keep a point from being removed later, click its pin (**Keep**).
+After an update made with the [update app](Updating-Glassfort), Glassfort
+keeps the point after the update by itself once the computer has started
+normally, so the newest working state is never removed.
 
 ## When the computer does not start any more
 

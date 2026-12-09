@@ -14,7 +14,7 @@ the repository:
 
 ## Testing the developer preview
 
-The most useful help right now: install [v0.1](https://github.com/glassfortos/GlassfortOS/releases/tag/v0.1) in a virtual machine
+The most useful help right now: install [v0.2](https://github.com/glassfortos/GlassfortOS/releases/tag/v0.2) in a virtual machine
 (UEFI firmware, for example GNOME Boxes or virt-manager with OVMF) or on a
 spare PC, and [report what breaks](https://github.com/glassfortos/GlassfortOS/issues/new/choose).
 Mention the release and whether it ran in a VM or on real hardware.

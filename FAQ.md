@@ -4,7 +4,7 @@
 Yes. Glassfort is open source under the GPL and free to use.
 
 **Can I download it?**
-Yes, as a developer preview: [v0.1](https://github.com/glassfortos/GlassfortOS/releases/tag/v0.1) is for developers and testers,
+Yes, as a developer preview: [v0.2](https://github.com/glassfortos/GlassfortOS/releases/tag/v0.2) is for developers and testers,
 not for daily use. See [Installing Glassfort](Installing-Glassfort) for how to
 put it on a USB stick. Follow the
 [roadmap](https://github.com/orgs/glassfortos/projects/1) for what comes next.

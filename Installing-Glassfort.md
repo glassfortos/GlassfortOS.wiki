@@ -1,7 +1,7 @@
 # Installing Glassfort
 
 > This page describes the installer in the developer preview
-> [v0.1](https://github.com/glassfortos/GlassfortOS/releases/tag/v0.1). It is for developers and testers, not for a computer whose
+> [v0.2](https://github.com/glassfortos/GlassfortOS/releases/tag/v0.2). It is for developers and testers, not for a computer whose
 > data you need.
 
 ## What you need
@@ -19,18 +19,23 @@
 ## Getting the ISO
 
 Download both ISO parts and `SHA256SUMS` from the
-[v0.1 release](https://github.com/glassfortos/GlassfortOS/releases/tag/v0.1)
+[v0.2 release](https://github.com/glassfortos/GlassfortOS/releases/tag/v0.2)
 into one folder (GitHub allows at most 2 GiB per file). On Linux, join and
 check them:
 
 ```sh
-cat glassfort-2026.12-x86_64.iso.part* > glassfort-2026.12-x86_64.iso
+cat glassfort-2026.12.09-x86_64.iso.part* > glassfort-2026.12.09-x86_64.iso
 sha256sum -c --ignore-missing SHA256SUMS
 ```
 
 Then write the ISO to the USB stick, for example with GNOME Disks
-(*Restore Disk Image*), Ventoy or `dd`. Secure Boot is not supported yet:
-turn it off in the firmware settings.
+(*Restore Disk Image*), Ventoy or `dd`.
+
+**Secure Boot:** v0.2 can set up Secure Boot with Glassfort's own keys, but
+this has only been tested in virtual machines so far. On a real PC, turn
+Secure Boot off in the firmware settings for now. If your firmware is in
+*setup mode*, the installer enrolls Glassfort's keys and tells you so on the
+last screen.
 
 ## Starting the installer
 
@@ -46,7 +51,12 @@ the desktop first and start the installer again from the dock.
 2. **Wi-Fi.** Choose a network and enter its password. With a cable and a
    working connection this screen is skipped.
 3. **Disk.** Choose the disk and confirm that everything on it may be
-   deleted. *Encrypt the disk* is on and recommended.
+   deleted. *Encrypt the disk* is on and recommended. When the computer
+   has a security chip (TPM 2.0) and Secure Boot can be set up, you can also
+   choose *Unlock automatically with the computer's security chip (TPM)*:
+   after one more password at the first start, the disk unlocks by itself as
+   long as Secure Boot stays on. Your password and the recovery key keep
+   working. Tested in virtual machines only.
 4. **Your account.** Your name, user name and password. By default the same
    password also unlocks the disk; you can choose a separate disk password.
 5. **Look.** Light, dark, or automatic (light by day, dark at night).

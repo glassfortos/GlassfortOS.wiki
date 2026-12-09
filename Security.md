@@ -35,7 +35,21 @@ Internet**, then the network, *General* tab, *Firewall zone*).
 - Hardened kernel settings, compressed swap in memory (zram).
 - Admin actions such as restoring a restore point ask for your password.
 
-Secure Boot with your own keys and unlocking with the TPM are planned.
+## Secure Boot and TPM (tested in virtual machines only)
+
+- **Secure Boot:** when the firmware is in setup mode, the installer creates
+  Glassfort's own keys and enrolls them (Microsoft's keys stay, for firmware
+  drivers and Windows). The boot menu checks every kernel by its hash, and
+  Glassfort keeps the boot files signed after each update.
+- **TPM unlock (optional):** with Secure Boot, the security chip can unlock
+  the encrypted disk, so you do not type the disk password at every start.
+  If the disk is taken out of the computer or Secure Boot is turned off, the
+  password is needed again.
+- **Signed packages:** Glassfort's own packages are signed, and the system
+  installs them only with a valid signature.
+
+These have not been tried on real firmware yet; on a real PC keep Secure
+Boot off for now.
 
 Found a security problem? Please report it privately – see
 [Getting help](Getting-help).
